@@ -1,0 +1,28 @@
+body {
+  width: 100vw;
+  min-height: 100vh;
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}
+
+h1 {
+  background-color: var(--black);
+  color: var(--white);
+
+  @media (--viewport-md) {
+    color: red;
+  }
+}
+
+button {
+  @mixin focus;
+}
